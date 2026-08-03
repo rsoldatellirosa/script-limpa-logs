@@ -1,0 +1,26 @@
+# Configuração real (nunca commitar)
+servers.json
+.env
+*.local
+
+# Logs gerados pela execução
+cleanup_*.log
+ftp_cleanup_*.log
+*.log
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Documentos internos
+*.docx
+*.pdf
+
+# SO / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
